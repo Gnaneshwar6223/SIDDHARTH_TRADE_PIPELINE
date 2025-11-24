@@ -1,0 +1,27 @@
+-- schema.sql
+CREATE TABLE shipments (
+    id SERIAL PRIMARY KEY,
+    date_of_shipment DATE,
+    year INTEGER,
+    month INTEGER,
+    quarter TEXT,
+    goods_description TEXT,
+    unit TEXT,
+    unit_standardized TEXT,
+    quantity NUMERIC,
+    total_value_inr NUMERIC,
+    duty_paid_inr NUMERIC,
+    grand_total_inr NUMERIC,
+    landed_cost_per_unit NUMERIC,
+    hsn_code TEXT,
+    hsn_description TEXT,
+    supplier_name TEXT,
+    model_name TEXT,
+    model_number TEXT,
+    capacity_spec TEXT,
+    material_type TEXT,
+    embedded_quantity INTEGER,
+    unit_price_usd NUMERIC,
+    category TEXT,
+    sub_category TEXT
+);
